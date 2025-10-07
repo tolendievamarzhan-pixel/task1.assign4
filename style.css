@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  gap: 10px;
+}
+
+.box {
+  flex: 1;
+  padding: 40px;
+  background-color: lightpink;
+  border: 2px solid #d66fa8;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-wrap: wrap;
+  }
+  .box {
+    flex: 1 1 45%; 
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    flex-direction: column;
+  }
+  .box {
+    flex: 1 1 100%;
+  }
+}
